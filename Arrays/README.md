@@ -10,7 +10,7 @@ This folder contains my Java solutions to common array problems.
 - [x] Maximum Subarray Sum
 - [x] Best Time to Buy and Sell Stock
 - [x] Contains Duplicate
-- [ ] Product of Array Except Self
+- [x] Product of Array Except Self
 
 ---
 

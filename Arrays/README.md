@@ -1,33 +1,56 @@
 
 # Array Problems in Java
 
-This folder contains solutions to common array problems using Java.
+This folder contains my Java solutions to common array problems.
+
+## Problem Checklist
+
+- [x] Two Sum
+- [x] Second Largest Element
+- [ ] Maximum Subarray Sum
+- [ ] Best Time to Buy and Sell Stock
+- [ ] Contains Duplicate
+- [ ] Product of Array Except Self
+
+---
 
 ## 1. Two Sum
 
-**Problem:** Given an array of integers and a target, return the indices of two numbers whose sum equals the target.
+**Problem:** Find two numbers whose sum equals the target and return their indices.
 
-### Example
+**Example:**
+- Input: nums = [2, 7, 11, 15], target = 9
+- Output: [0, 1]
 
-Input:
-- nums = [2, 7, 11, 15]
-- target = 9
+**Approach:**
+- Use a HashMap to store numbers and their indices.
+- Calculate the complement: target - nums[i].
+- Check whether the complement already exists.
+- If found, return both indices.
 
-Output:
-- [0, 1]
+**Complexity:**
+- Time: O(n)
+- Space: O(n)
 
-Explanation:
-- nums[0] + nums[1] = 2 + 7 = 9
+**Solution:** [TwoSum.java](TwoSum.java)
 
-### Approach
-- Use a HashMap to store previously visited numbers and their indices.
-- Calculate the complement (`target - nums[i]`).
-- If the complement exists in the map, return both indices.
-- Otherwise, store the current number and its index.
+---
 
-### Complexity
-- Time Complexity: O(n)
-- Space Complexity: O(n)
+## 2. Second Largest Element
 
-### Java Solution
-See [TwoSum.java](TwoSum.java).
+**Problem:** Find the second largest distinct element without sorting the array.
+
+**Example:**
+- Input: [12, 35, 1, 10, 34, 1]
+- Output: 34
+
+**Approach:**
+- Track the largest and second largest elements.
+- Traverse the array once.
+- Update both values when necessary.
+
+**Complexity:**
+- Time: O(n)
+- Space: O(1)
+
+**Solution:** [SecondLargest.java](SecondLargest.java)

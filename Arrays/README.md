@@ -9,7 +9,7 @@ This folder contains my Java solutions to common array problems.
 - [x] Second Largest Element
 - [x] Maximum Subarray Sum
 - [x] Best Time to Buy and Sell Stock
-- [ ] Contains Duplicate
+- [x] Contains Duplicate
 - [ ] Product of Array Except Self
 
 ---
